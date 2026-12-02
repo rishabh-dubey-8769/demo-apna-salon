@@ -1,13 +1,3 @@
-<!-- 
-
-C:\Users\sudha\OneDrive\Documents\Desktop\salon-1\backend
-
-
-C:\Users\sudha\OneDrive\Documents\Desktop\salon-1\frontend
-
-
- -->
-
 # SalonFlow
 
 SalonFlow is a React/Vite salon discovery and queue-booking app backed by an Express API and MongoDB. The app includes email OTP registration, email/SMS OTP password recovery, required unverified mobile contact numbers for new customer and owner accounts, HTTP-only JWT sessions, live queue estimates, standard FIFO and express priority, UPI advance payment instructions with administrator bank verification, owner operations, admin approval, filtered reports, and CSV export.
